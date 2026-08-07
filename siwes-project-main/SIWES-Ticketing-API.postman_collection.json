@@ -1,0 +1,2749 @@
+﻿{
+    "info":  {
+                 "_postman_id":  "bcd67443-07cc-49ee-a36c-f6a826832124",
+                 "name":  "SIWES Ticketing API",
+                 "description":  "All Spring MVC controller endpoints in the SIWES Ticketing project. Example bodies follow the request DTOs. Start the app locally and adjust collection variables as records are created.",
+                 "schema":  "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+             },
+    "item":  [
+                 {
+                     "name":  "Users",
+                     "item":  [
+                                  {
+                                      "name":  "Create user",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/users",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/users",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "users"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"password\":  \"Password123!\",\r\n    \"fullName\":  \"Jane Doe\",\r\n    \"roleIds\":  [\r\n                    1\r\n                ],\r\n    \"email\":  \"jane.doe@example.com\",\r\n    \"status\":  \"ACTIVE\",\r\n    \"phoneNumber\":  \"+2348012345678\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get user by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/users/{{userId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/users/{{userId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "users",
+                                                                               "{{userId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all users",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/users",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/users",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "users"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update user",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/users/{{userId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/users/{{userId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "users",
+                                                                               "{{userId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"password\":  \"Password123!\",\r\n    \"fullName\":  \"Jane Doe\",\r\n    \"roleIds\":  [\r\n                    1\r\n                ],\r\n    \"email\":  \"jane.doe@example.com\",\r\n    \"status\":  \"ACTIVE\",\r\n    \"phoneNumber\":  \"+2348012345678\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete user",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/users/{{userId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/users/{{userId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "users",
+                                                                               "{{userId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Roles",
+                     "item":  [
+                                  {
+                                      "name":  "Create role",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/roles",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/roles",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "roles"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"description\":  \"Handles support tickets\",\r\n    \"name\":  \"Support Agent\",\r\n    \"permissionIds\":  [\r\n                          1\r\n                      ]\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get role by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/roles/{{roleId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/roles/{{roleId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "roles",
+                                                                               "{{roleId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all roles",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/roles",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/roles",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "roles"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update role",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/roles/{{roleId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/roles/{{roleId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "roles",
+                                                                               "{{roleId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"description\":  \"Handles support tickets\",\r\n    \"name\":  \"Support Agent\",\r\n    \"permissionIds\":  [\r\n                          1\r\n                      ]\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete role",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/roles/{{roleId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/roles/{{roleId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "roles",
+                                                                               "{{roleId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Permissions",
+                     "item":  [
+                                  {
+                                      "name":  "Create permission",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/permissions",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/permissions",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "permissions"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"name\":  \"TICKET_READ\",\r\n    \"description\":  \"View tickets\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get permission by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/permissions/{{permissionId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/permissions/{{permissionId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "permissions",
+                                                                               "{{permissionId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all permissions",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/permissions",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/permissions",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "permissions"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update permission",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/permissions/{{permissionId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/permissions/{{permissionId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "permissions",
+                                                                               "{{permissionId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"name\":  \"TICKET_READ\",\r\n    \"description\":  \"View tickets\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete permission",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/permissions/{{permissionId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/permissions/{{permissionId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "permissions",
+                                                                               "{{permissionId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Clients",
+                     "item":  [
+                                  {
+                                      "name":  "Create client",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/clients",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/clients",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "clients"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"status\":  \"ACTIVE\",\r\n    \"address\":  \"Lagos, Nigeria\",\r\n    \"contactPerson\":  \"Jane Doe\",\r\n    \"email\":  \"jane@acme.example\",\r\n    \"companyName\":  \"Acme Ltd\",\r\n    \"phoneNumber\":  \"+2348012345678\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get client by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/clients/{{clientId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/clients/{{clientId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "clients",
+                                                                               "{{clientId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all clients",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/clients",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/clients",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "clients"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update client",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/clients/{{clientId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/clients/{{clientId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "clients",
+                                                                               "{{clientId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"status\":  \"ACTIVE\",\r\n    \"address\":  \"Lagos, Nigeria\",\r\n    \"contactPerson\":  \"Jane Doe\",\r\n    \"email\":  \"jane@acme.example\",\r\n    \"companyName\":  \"Acme Ltd\",\r\n    \"phoneNumber\":  \"+2348012345678\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete client",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/clients/{{clientId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/clients/{{clientId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "clients",
+                                                                               "{{clientId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Client Systems",
+                     "item":  [
+                                  {
+                                      "name":  "Create client system",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/client-systems",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/client-systems",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "client-systems"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"description\":  \"Customer-facing portal\",\r\n    \"environment\":  \"PRODUCTION\",\r\n    \"applicationUrl\":  \"https://portal.example.com\",\r\n    \"clientId\":  1,\r\n    \"systemName\":  \"Customer Portal\",\r\n    \"status\":  \"ACTIVE\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get client system by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/client-systems/{{clientSystemId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/client-systems/{{clientSystemId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "client-systems",
+                                                                               "{{clientSystemId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all client systems",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/client-systems",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/client-systems",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "client-systems"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update client system",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/client-systems/{{clientSystemId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/client-systems/{{clientSystemId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "client-systems",
+                                                                               "{{clientSystemId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"description\":  \"Customer-facing portal\",\r\n    \"environment\":  \"PRODUCTION\",\r\n    \"applicationUrl\":  \"https://portal.example.com\",\r\n    \"clientId\":  1,\r\n    \"systemName\":  \"Customer Portal\",\r\n    \"status\":  \"ACTIVE\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete client system",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/client-systems/{{clientSystemId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/client-systems/{{clientSystemId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "client-systems",
+                                                                               "{{clientSystemId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Categories",
+                     "item":  [
+                                  {
+                                      "name":  "Create category",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/categories",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/categories",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "categories"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"description\":  \"Technical support requests\",\r\n    \"name\":  \"Technical Support\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get category by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/categories/{{categoryId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/categories/{{categoryId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "categories",
+                                                                               "{{categoryId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all categories",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/categories",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/categories",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "categories"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update category",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/categories/{{categoryId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/categories/{{categoryId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "categories",
+                                                                               "{{categoryId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"description\":  \"Technical support requests\",\r\n    \"name\":  \"Technical Support\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete category",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/categories/{{categoryId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/categories/{{categoryId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "categories",
+                                                                               "{{categoryId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Priorities",
+                     "item":  [
+                                  {
+                                      "name":  "Create priority",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/priorities",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/priorities",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "priorities"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"code\":  \"HIGH\",\r\n    \"name\":  \"High\",\r\n    \"description\":  \"High-priority request\",\r\n    \"rankOrder\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get priority by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/priorities/{{priorityId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/priorities/{{priorityId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "priorities",
+                                                                               "{{priorityId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all priorities",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/priorities",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/priorities",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "priorities"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update priority",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/priorities/{{priorityId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/priorities/{{priorityId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "priorities",
+                                                                               "{{priorityId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"active\":  true,\r\n    \"code\":  \"HIGH\",\r\n    \"name\":  \"High\",\r\n    \"description\":  \"High-priority request\",\r\n    \"rankOrder\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete priority",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/priorities/{{priorityId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/priorities/{{priorityId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "priorities",
+                                                                               "{{priorityId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Staff",
+                     "item":  [
+                                  {
+                                      "name":  "Create staff",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/staff",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/staff",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "staff"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"department\":  \"Support\",\r\n    \"jobTitle\":  \"Support Engineer\",\r\n    \"available\":  true,\r\n    \"employeeNumber\":  \"EMP-001\",\r\n    \"userId\":  1,\r\n    \"status\":  \"ACTIVE\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get staff by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/staff/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/staff/{{staffId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "staff",
+                                                                               "{{staffId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all staff",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/staff",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/staff",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "staff"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update staff",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/staff/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/staff/{{staffId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "staff",
+                                                                               "{{staffId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"department\":  \"Support\",\r\n    \"jobTitle\":  \"Support Engineer\",\r\n    \"available\":  true,\r\n    \"employeeNumber\":  \"EMP-001\",\r\n    \"userId\":  1,\r\n    \"status\":  \"ACTIVE\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete staff",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/staff/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/staff/{{staffId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "staff",
+                                                                               "{{staffId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "SLA Policies",
+                     "item":  [
+                                  {
+                                      "name":  "Create SLA policy",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/sla-policies",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"resolutionMinutes\":  240,\r\n    \"warningBeforeMinutes\":  30,\r\n    \"name\":  \"High Priority SLA\",\r\n    \"categoryId\":  1,\r\n    \"pauseWhenWaitingForCustomer\":  true,\r\n    \"priorityId\":  1,\r\n    \"firstResponseMinutes\":  30,\r\n    \"active\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all SLA policies",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/sla-policies",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get SLA policy by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/sla-policies/{{slaPolicyId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/{{slaPolicyId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "{{slaPolicyId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get active SLA policies",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/sla-policies/active",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/active",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "active"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get SLA policies by priority",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/sla-policies/priority/{{priorityId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/priority/{{priorityId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "priority",
+                                                                               "{{priorityId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get SLA policies by category",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/sla-policies/category/{{categoryId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/category/{{categoryId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "category",
+                                                                               "{{categoryId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update SLA policy",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/sla-policies/{{slaPolicyId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/{{slaPolicyId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "{{slaPolicyId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"resolutionMinutes\":  240,\r\n    \"warningBeforeMinutes\":  30,\r\n    \"name\":  \"High Priority SLA\",\r\n    \"categoryId\":  1,\r\n    \"pauseWhenWaitingForCustomer\":  true,\r\n    \"priorityId\":  1,\r\n    \"firstResponseMinutes\":  30,\r\n    \"active\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete SLA policy",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/sla-policies/{{slaPolicyId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/sla-policies/{{slaPolicyId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "sla-policies",
+                                                                               "{{slaPolicyId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Tickets",
+                     "item":  [
+                                  {
+                                      "name":  "Create ticket",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/tickets",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"categoryId\":  1,\r\n    \"description\":  \"The login page rejects valid credentials.\",\r\n    \"resolutionSummary\":  null,\r\n    \"clientSystemId\":  1,\r\n    \"createdById\":  1,\r\n    \"rootCause\":  null,\r\n    \"assignedStaffId\":  1,\r\n    \"subject\":  \"Unable to log in\",\r\n    \"clientId\":  1,\r\n    \"priorityId\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get ticket by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get ticket by reference",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets/reference/{{ticketReference}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/reference/{{ticketReference}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "reference",
+                                                                               "{{ticketReference}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all tickets",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets?page={{page}}\u0026size={{pageSize}}\u0026sort=createdAt,desc",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "page",
+                                                                                    "value":  "{{page}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "size",
+                                                                                    "value":  "{{pageSize}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "sort",
+                                                                                    "value":  "createdAt,desc"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get tickets by status",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets/status/{{ticketStatus}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/status/{{ticketStatus}}?page={{page}}\u0026size={{pageSize}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "status",
+                                                                               "{{ticketStatus}}"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "page",
+                                                                                    "value":  "{{page}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "size",
+                                                                                    "value":  "{{pageSize}}"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get tickets by client",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets/client/{{clientId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/client/{{clientId}}?page={{page}}\u0026size={{pageSize}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "client",
+                                                                               "{{clientId}}"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "page",
+                                                                                    "value":  "{{page}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "size",
+                                                                                    "value":  "{{pageSize}}"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get tickets by assigned staff",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/tickets/staff/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/staff/{{staffId}}?page={{page}}\u0026size={{pageSize}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "staff",
+                                                                               "{{staffId}}"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "page",
+                                                                                    "value":  "{{page}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "size",
+                                                                                    "value":  "{{pageSize}}"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update ticket",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/tickets/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"categoryId\":  1,\r\n    \"description\":  \"The login page rejects valid credentials.\",\r\n    \"resolutionSummary\":  null,\r\n    \"clientSystemId\":  1,\r\n    \"createdById\":  1,\r\n    \"rootCause\":  null,\r\n    \"assignedStaffId\":  1,\r\n    \"subject\":  \"Unable to log in\",\r\n    \"clientId\":  1,\r\n    \"priorityId\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Assign ticket",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "PUT /api/tickets/{{ticketId}}/assign/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/{{ticketId}}/assign/{{staffId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "{{ticketId}}",
+                                                                               "assign",
+                                                                               "{{staffId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Change ticket status",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "PUT /api/tickets/{{ticketId}}/status/{{ticketStatus}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/tickets/{{ticketId}}/status/{{ticketStatus}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "tickets",
+                                                                               "{{ticketId}}",
+                                                                               "status",
+                                                                               "{{ticketStatus}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Ticket Assignments",
+                     "item":  [
+                                  {
+                                      "name":  "Assign ticket (assignment record)",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/ticket-assignments",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-assignments",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-assignments"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"assignedById\":  1,\r\n    \"assignedStaffId\":  1,\r\n    \"ticketId\":  1,\r\n    \"reason\":  \"Assigned to available agent\",\r\n    \"assignmentType\":  \"ASSIGNED\",\r\n    \"previousStaffId\":  null\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get assignment by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-assignments/{{assignmentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-assignments/{{assignmentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-assignments",
+                                                                               "{{assignmentId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get assignments by ticket",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-assignments/ticket/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-assignments/ticket/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-assignments",
+                                                                               "ticket",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get assignments by staff",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-assignments/staff/{{staffId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-assignments/staff/{{staffId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-assignments",
+                                                                               "staff",
+                                                                               "{{staffId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Ticket Comments",
+                     "item":  [
+                                  {
+                                      "name":  "Add comment",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/ticket-comments",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-comments",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-comments"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"message\":  \"We are investigating this issue.\",\r\n    \"visibility\":  \"PUBLIC\",\r\n    \"ticketId\":  1,\r\n    \"authorId\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get comment by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-comments/{{commentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-comments/{{commentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-comments",
+                                                                               "{{commentId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get comments by ticket",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-comments/ticket/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-comments/ticket/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-comments",
+                                                                               "ticket",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Update comment",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "PUT /api/ticket-comments/{{commentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-comments/{{commentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-comments",
+                                                                               "{{commentId}}"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"message\":  \"We are investigating this issue.\",\r\n    \"visibility\":  \"PUBLIC\",\r\n    \"ticketId\":  1,\r\n    \"authorId\":  1\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete comment",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/ticket-comments/{{commentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-comments/{{commentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-comments",
+                                                                               "{{commentId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Ticket Attachments",
+                     "item":  [
+                                  {
+                                      "name":  "Create attachment metadata",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/ticket-attachments",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-attachments",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-attachments"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"storedFilename\":  \"uuid-screenshot.png\",\r\n    \"uploadedById\":  1,\r\n    \"originalFilename\":  \"screenshot.png\",\r\n    \"ticketId\":  1,\r\n    \"storagePath\":  \"/uploads/uuid-screenshot.png\",\r\n    \"contentType\":  \"image/png\",\r\n    \"fileSizeBytes\":  102400\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get attachment by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-attachments/{{attachmentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-attachments/{{attachmentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-attachments",
+                                                                               "{{attachmentId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get attachments by ticket",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-attachments/ticket/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-attachments/ticket/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-attachments",
+                                                                               "ticket",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Delete attachment",
+                                      "request":  {
+                                                      "method":  "DELETE",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "DELETE /api/ticket-attachments/{{attachmentId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-attachments/{{attachmentId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-attachments",
+                                                                               "{{attachmentId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Ticket Feedback",
+                     "item":  [
+                                  {
+                                      "name":  "Submit feedback",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/ticket-feedback",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-feedback",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-feedback"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"submittedById\":  1,\r\n    \"rating\":  5,\r\n    \"comment\":  \"Excellent support\",\r\n    \"ticketId\":  1,\r\n    \"satisfied\":  true\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get feedback by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-feedback/{{feedbackId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-feedback/{{feedbackId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-feedback",
+                                                                               "{{feedbackId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get feedback by ticket",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-feedback/ticket/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-feedback/ticket/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-feedback",
+                                                                               "ticket",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get all feedback",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-feedback",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-feedback",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-feedback"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get average rating",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-feedback/average-rating",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-feedback/average-rating",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-feedback",
+                                                                               "average-rating"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Ticket History",
+                     "item":  [
+                                  {
+                                      "name":  "Get ticket history",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/ticket-history/ticket/{{ticketId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/ticket-history/ticket/{{ticketId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "ticket-history",
+                                                                               "ticket",
+                                                                               "{{ticketId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Notifications",
+                     "item":  [
+                                  {
+                                      "name":  "Create notification",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Content-Type",
+                                                                         "value":  "application/json",
+                                                                         "type":  "text"
+                                                                     }
+                                                                 ],
+                                                      "description":  "POST /api/notifications",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications"
+                                                                           ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"read\":  false,\r\n    \"message\":  \"Your ticket has been updated.\",\r\n    \"recipientId\":  1,\r\n    \"notificationType\":  \"GENERAL\",\r\n    \"ticketId\":  1,\r\n    \"title\":  \"Ticket update\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get notification by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/notifications/{{notificationId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications/{{notificationId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications",
+                                                                               "{{notificationId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get notifications by recipient",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/notifications/recipient/{{recipientId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications/recipient/{{recipientId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications",
+                                                                               "recipient",
+                                                                               "{{recipientId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get unread notifications",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/notifications/recipient/{{recipientId}}/unread",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications/recipient/{{recipientId}}/unread",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications",
+                                                                               "recipient",
+                                                                               "{{recipientId}}",
+                                                                               "unread"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Mark notification as read",
+                                      "request":  {
+                                                      "method":  "PUT",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "PUT /api/notifications/{{notificationId}}/read",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications/{{notificationId}}/read",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications",
+                                                                               "{{notificationId}}",
+                                                                               "read"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Count unread notifications",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/notifications/recipient/{{recipientId}}/count",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/notifications/recipient/{{recipientId}}/count",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "notifications",
+                                                                               "recipient",
+                                                                               "{{recipientId}}",
+                                                                               "count"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Audit Logs",
+                     "item":  [
+                                  {
+                                      "name":  "Get audit log by ID",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/audit-logs/{{auditLogId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/audit-logs/{{auditLogId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "audit-logs",
+                                                                               "{{auditLogId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get audit logs by actor",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/audit-logs/actor/{{actorId}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/audit-logs/actor/{{actorId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "audit-logs",
+                                                                               "actor",
+                                                                               "{{actorId}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get audit logs by action",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/audit-logs/action/{{auditAction}}",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/audit-logs/action/{{auditAction}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "audit-logs",
+                                                                               "action",
+                                                                               "{{auditAction}}"
+                                                                           ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get audit logs by entity",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/audit-logs/entity",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/audit-logs/entity?entityType={{entityType}}\u0026entityId={{entityId}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "audit-logs",
+                                                                               "entity"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "entityType",
+                                                                                    "value":  "{{entityType}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "entityId",
+                                                                                    "value":  "{{entityId}}"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  },
+                                  {
+                                      "name":  "Get audit logs between dates",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "description":  "GET /api/audit-logs/between",
+                                                      "url":  {
+                                                                  "raw":  "{{baseUrl}}/api/audit-logs/between?startDate={{startDate}}\u0026endDate={{endDate}}",
+                                                                  "host":  [
+                                                                               "{{baseUrl}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "api",
+                                                                               "audit-logs",
+                                                                               "between"
+                                                                           ],
+                                                                  "query":  [
+                                                                                {
+                                                                                    "key":  "startDate",
+                                                                                    "value":  "{{startDate}}"
+                                                                                },
+                                                                                {
+                                                                                    "key":  "endDate",
+                                                                                    "value":  "{{endDate}}"
+                                                                                }
+                                                                            ]
+                                                              }
+                                                  },
+                                      "response":  [
+
+                                                   ]
+                                  }
+                              ]
+                 }
+             ],
+    "variable":  [
+                     {
+                         "key":  "baseUrl",
+                         "type":  "string",
+                         "value":  "http://localhost:8095"
+                     },
+                     {
+                         "key":  "page",
+                         "type":  "string",
+                         "value":  "0"
+                     },
+                     {
+                         "key":  "pageSize",
+                         "type":  "string",
+                         "value":  "20"
+                     },
+                     {
+                         "key":  "ticketStatus",
+                         "type":  "string",
+                         "value":  "OPEN"
+                     },
+                     {
+                         "key":  "ticketReference",
+                         "type":  "string",
+                         "value":  "TKT-001"
+                     },
+                     {
+                         "key":  "auditAction",
+                         "type":  "string",
+                         "value":  "CREATE"
+                     },
+                     {
+                         "key":  "entityType",
+                         "type":  "string",
+                         "value":  "Ticket"
+                     },
+                     {
+                         "key":  "entityId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "startDate",
+                         "type":  "string",
+                         "value":  "2026-01-01T00:00:00"
+                     },
+                     {
+                         "key":  "endDate",
+                         "type":  "string",
+                         "value":  "2026-12-31T23:59:59"
+                     },
+                     {
+                         "key":  "userId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "roleId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "permissionId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "clientId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "clientSystemId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "categoryId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "priorityId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "staffId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "slaPolicyId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "ticketId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "assignmentId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "commentId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "attachmentId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "feedbackId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "notificationId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "recipientId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "auditLogId",
+                         "type":  "string",
+                         "value":  "1"
+                     },
+                     {
+                         "key":  "actorId",
+                         "type":  "string",
+                         "value":  "1"
+                     }
+                 ]
+}

@@ -1,0 +1,16 @@
+package com.mablewave.ticketing.entity.enums;
+
+public enum NotificationType {
+    TICKET_CREATED,
+    TICKET_ASSIGNED,
+    TICKET_UPDATED,
+    CUSTOMER_REPLIED,
+    INFORMATION_REQUESTED,
+    SLA_WARNING,
+    SLA_BREACHED,
+    TICKET_ESCALATED,
+    TICKET_RESOLVED,
+    TICKET_REOPENED,
+    TICKET_CLOSED,
+    GENERAL
+}
