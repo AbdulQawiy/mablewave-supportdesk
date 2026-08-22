@@ -1,0 +1,9 @@
+target
+frontend/node_modules
+frontend/src
+frontend/index.html
+frontend/package*.json
+frontend/vite.config.js
+.idea
+.git
+*.log
