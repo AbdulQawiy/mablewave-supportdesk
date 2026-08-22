@@ -4,7 +4,7 @@ import {BrowserRouter,Navigate,Route,Routes,useLocation,useNavigate,useParams} f
 import {Activity,AlertTriangle,ArrowLeft,BarChart3,Bell,Building2,Check,CheckCircle2,ChevronDown,ChevronRight,Clock3,Download,Eye,FileText,Headphones,LayoutDashboard,LifeBuoy,Lock,LogOut,Menu,MessageSquare,MonitorCog,MoreHorizontal,Paperclip,Plus,Search,Send,Settings,ShieldCheck,SlidersHorizontal,Star,Ticket,Users,X,Zap} from 'lucide-react';
 import './styles.css';
 
-const API='/api';
+const API=import.meta.env.VITE_API_URL||'/api';
 const demoUsers={
   customer:{name:'Ada Okafor',email:'customer@mablewave.demo',role:'CUSTOMER',title:'Customer · Acme Finance',id:5,clientId:1},
   agent:{name:'David Eze',email:'agent@mablewave.demo',role:'SUPPORT_AGENT',title:'L1 Support Agent',id:2,staffId:2},

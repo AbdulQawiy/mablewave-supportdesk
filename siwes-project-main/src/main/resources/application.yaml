@@ -20,3 +20,7 @@ spring:
 
 server:
   port: ${PORT:8095}
+
+app:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
