@@ -6,9 +6,9 @@ spring:
     web-application-type: servlet
 
   datasource:
-    url: jdbc:postgresql://${DATABASE_HOST:localhost}:${DATABASE_PORT:5432}/${DATABASE_NAME:postgres}
-    username: ${DATABASE_USERNAME:postgres}
-    password: ${DATABASE_PASSWORD:postgres}
+    url: jdbc:postgresql://${DATABASE_HOST:${POSTGRESQL_ADDON_HOST:localhost}}:${DATABASE_PORT:${POSTGRESQL_ADDON_PORT:5432}}/${DATABASE_NAME:${POSTGRESQL_ADDON_DB:postgres}}
+    username: ${DATABASE_USERNAME:${POSTGRESQL_ADDON_USER:postgres}}
+    password: ${DATABASE_PASSWORD:${POSTGRESQL_ADDON_PASSWORD:postgres}}
 
   jpa:
     hibernate:

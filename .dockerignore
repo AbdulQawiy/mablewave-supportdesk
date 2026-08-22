@@ -1,0 +1,6 @@
+.git
+.idea
+siwes-project-main/target
+siwes-project-main/frontend/node_modules
+siwes-project-main/supportdesk-go54-upload.zip
+*.log
